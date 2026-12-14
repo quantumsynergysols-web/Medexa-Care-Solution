@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 
-/** Specialties page behaviour: live filter over card text and hidden search keywords. */
+/** Specialties page behavior: live filter over card text and hidden search keywords. */
 export default function SpecialtyFx() {
   useEffect(() => {
     const search = document.querySelector<HTMLInputElement>("#specSearch");

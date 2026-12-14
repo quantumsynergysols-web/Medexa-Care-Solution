@@ -33,12 +33,12 @@
     "svc-ar-followup": {
       "route": "/services/ar-follow-up",
       "title": "A/R Follow-Up — Service Detail | Medexa Care Solutions",
-      "description": "Systematic follow-up on everything you are owed, organised by aging bucket — payer calls, claim-status tracking and persistent work until every balance is…"
+      "description": "Systematic follow-up on everything you are owed, organized by aging bucket — payer calls, claim-status tracking and persistent work until every balance is…"
     },
     "svc-eligibility": {
       "route": "/services/eligibility-verification",
       "title": "Eligibility & Benefits Verification — Service Detail | Medexa Care Solutions",
-      "description": "Coverage, copay and deductible verified before the visit, with prior-authorisation support where a payer requires it — so eligibility problems are caught…"
+      "description": "Coverage, copay and deductible verified before the visit, with prior-authorization support where a payer requires it — so eligibility problems are caught…"
     },
     "svc-credentialing": {
       "route": "/services/credentialing",
@@ -78,7 +78,7 @@
     "ai-custom": {
       "route": "/ai-services/custom",
       "title": "Custom AI Solutions for Healthcare — AI Services | Medexa Care Solutions",
-      "description": "Don't see what you need? Any medical-related AI service — for a hospital, a medical centre, a clinic or a research team — designed and built around your…"
+      "description": "Don't see what you need? Any medical-related AI service — for a hospital, a medical center, a clinic or a research team — designed and built around your…"
     },
     "specialties": {
       "route": "/specialties",

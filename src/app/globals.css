@@ -662,3 +662,12 @@ nav.links .dd-panel a.dd-cta:hover{background:#0a6665;color:#fff}
 .feed-list{grid-template-columns:minmax(0,1fr)}
 .feed-list li{min-width:0}
 
+
+/* ----- QA 2026-12-12 ----- */
+/* Screen-reader-only text (live search results) */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+/* Small inline links get a 24 px tap target on touch screens (WCAG 2.2 target size) */
+@media (pointer:coarse){
+  .crumbs a{display:inline-flex;align-items:center;min-height:24px}
+  .consent a{display:inline-block;padding:4px 2px}
+}

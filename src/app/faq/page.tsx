@@ -2,6 +2,7 @@ import type { CSSProperties } from "react";
 import Link from "next/link";
 import { ContactForm } from "@/components/LeadForms";
 import FaqFx from "@/components/fx/FaqFx";
+import PageSchema from "@/components/StructuredData";
 import { pageMetadata } from "@/lib/site";
 
 export const metadata = pageMetadata("faq");
@@ -9,6 +10,7 @@ export const metadata = pageMetadata("faq");
 export default function FaqPage() {
   return (
     <>
+<PageSchema id="faq" />
 <div className="page active" data-page="faq">
 <section className="page-hero">
 <div className="grid-bg" aria-hidden="true"></div>
@@ -53,6 +55,7 @@ export default function FaqPage() {
 <div className="faq reveal" data-q="ai replace staff systems jobs"><button type="button" aria-expanded="false">{"Will your AI Services replace our staff or our current systems?"}<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M6 9l6 6 6-6" /></svg></button><div className="ans"><p>{"No. Our AI Services are built around how your facility already runs and the systems you already use. The AI takes over routine operations, coordination, records and administration — the everyday manual work — while anything urgent, clinical or sensitive stays with your people. Your team keeps control; the system handles the volume."}</p></div></div>
 <div className="faq reveal" data-q="ai services cost price how much"><button type="button" aria-expanded="false">{"How much do AI Services cost?"}<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M6 9l6 6 6-6" /></svg></button><div className="ans"><p>{"It depends on scope — running one clinic on an AI system is a very different project from a complete AI system for a full hospital. After a free AI consultation, you'll receive a written plan with an exact quote before any work begins. No build starts without your approval of that plan."}</p></div></div>
 </div>
+<p className="sr-only" id="faqStatus" aria-live="polite"></p>
 <div className="faq-empty" id="faqEmpty">{"No question matches that search. "}<Link href="/contact" style={{ fontWeight: "700" } as CSSProperties}>{"Ask us directly"}</Link>{" — we'll answer on your audit or consultation call."}</div>
 <div style={{ maxWidth: "820px", margin: "40px auto 0" } as CSSProperties} className="reveal">
 <div className="ai-note" style={{ marginTop: "0", maxWidth: "none" } as CSSProperties}>

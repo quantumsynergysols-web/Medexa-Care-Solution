@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import Link from "next/link";
 import { PricingForm } from "@/components/LeadForms";
+import PageSchema from "@/components/StructuredData";
 import { pageMetadata } from "@/lib/site";
 
 export const metadata = pageMetadata("pricing");
@@ -8,6 +9,7 @@ export const metadata = pageMetadata("pricing");
 export default function PricingPage() {
   return (
     <>
+<PageSchema id="pricing" />
 <div className="page active" data-page="pricing">
 <section className="page-hero">
 <div className="grid-bg" aria-hidden="true"></div>
@@ -91,21 +93,6 @@ export default function PricingPage() {
 <div className="cp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span><b>{"Pay for paid"}</b>{" — if a claim is not paid, you are not charged for it."}</span></div>
 <div className="cp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span><b>{"No setup surprises"}</b>{" — your tier and exact rate are confirmed in writing before any work begins."}</span></div>
 <div className="cp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span><b>{"Exact figure in writing"}</b>{" — after you send the form, we review your numbers and send your custom quote. No obligation to proceed."}</span></div>
-</div>
-</div>
-<PricingForm />
-</div>
-</section>
-<section className="section section-soft" style={{ paddingTop: "56px" } as CSSProperties}>
-<div className="wrap contact-strip-grid" style={{ alignItems: "start" } as CSSProperties}>
-<div className="reveal-l">
-<p className="kicker">{"Pricing · Based on Your Collections"}</p>
-<h2 style={{ fontSize: "clamp(25px,3.2vw,34px)", lineHeight: "1.18", margin: "0 0 12px" } as CSSProperties}>{"Or get your custom pricing quote"}</h2>
-<p style={{ color: "var(--muted)", margin: "0 0 18px", fontSize: "16.5px" } as CSSProperties}>{"Prefer to start with price? Rates run from 4.99% down to as low as 2.99% of collections, depending on your monthly volume — you only pay when you get paid. Send your collections and we will confirm your tier and exact rate in writing."}</p>
-<div className="contact-points">
-<div className="cp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span><b>{"Percentage of collections"}</b>{" — tied to what we actually collect for you."}</span></div>
-<div className="cp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span><b>{"Pay for paid"}</b>{" — no charge on unpaid claims."}</span></div>
-<div className="cp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span><b>{"No obligation"}</b>{" — the quote is yours to keep either way."}</span></div>
 </div>
 </div>
 <PricingForm />

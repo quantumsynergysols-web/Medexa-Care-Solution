@@ -1,0 +1,533 @@
+{
+  "pages": {
+    "ai-clinic": {
+      "route": "/ai-services/clinic-management",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "AI Services",
+          "path": "/ai-services"
+        },
+        {
+          "name": "AI Clinic Management",
+          "path": null
+        }
+      ],
+      "lede": "A single clinic or a whole group of clinics — managed together from one AI system, with the same standards, visibility and patient experience at every location."
+    },
+    "ai-custom": {
+      "route": "/ai-services/custom",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "AI Services",
+          "path": "/ai-services"
+        },
+        {
+          "name": "Custom AI Solutions for Healthcare",
+          "path": null
+        }
+      ],
+      "lede": "Don't see what you need? Any medical-related AI service — for a hospital, a medical center, a clinic or a research team — designed and built around your exact requirement."
+    },
+    "ai-hospital": {
+      "route": "/ai-services/hospital-management",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "AI Services",
+          "path": "/ai-services"
+        },
+        {
+          "name": "Complete AI Hospital Management",
+          "path": null
+        }
+      ],
+      "lede": "Front desk, patients, departments and administration — connected and run through one AI system designed around how your hospital actually works."
+    },
+    "ai-operations": {
+      "route": "/ai-services/operations",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "AI Services",
+          "path": "/ai-services"
+        },
+        {
+          "name": "Hospital Operations & Administration",
+          "path": null
+        }
+      ],
+      "lede": "Staff workflows, records, documents and reporting — the everyday manual work of running a facility, moved to AI so your people can do the work only people can do."
+    },
+    "ai-services": {
+      "route": "/ai-services",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "AI Services",
+          "path": null
+        }
+      ],
+      "lede": "This is our second, separate service line. Medical Billing lives on its own page — here, AI Services stand on their own. We don't sell one-off tools. We build complete, connected AI systems for hospitals, medical centers, clinics and practices — systems that can run a whole facility. Take either service on its own, or both — they are scoped, priced and delivered separately."
+    },
+    "ai-journey": {
+      "route": "/ai-services/patient-journey",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "AI Services",
+          "path": "/ai-services"
+        },
+        {
+          "name": "Patient Journey Automation",
+          "path": null
+        }
+      ],
+      "lede": "From the patient's first inquiry to their appointment to treatment follow-up — the entire journey automated as one connected flow, so no patient is lost between steps."
+    },
+    "ai-research": {
+      "route": "/ai-services/research-and-data",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "AI Services",
+          "path": "/ai-services"
+        },
+        {
+          "name": "Medical Research & Data",
+          "path": null
+        }
+      ],
+      "lede": "Medical research, data analysis, reports and insights through AI — turning the data your facility already holds into decisions, publications and improvements."
+    },
+    "contact": {
+      "route": "/contact",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Contact",
+          "path": null
+        }
+      ],
+      "lede": "Request a free billing audit, a free AI consultation, or both. Written findings, an exact quote, and no obligation — whichever you choose."
+    },
+    "faq": {
+      "route": "/faq",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "FAQ",
+          "path": null
+        }
+      ],
+      "lede": "Billing, pricing, security, AI Services and specialties — answered plainly. Search below, or ask us directly if yours isn't here."
+    },
+    "for-you": {
+      "route": "/for-you",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "For You",
+          "path": null
+        }
+      ],
+      "lede": "A solo physician and a hospital do not have the same billing problems. Find the segment that sounds like you — each one leads to the service set built for it."
+    },
+    "process": {
+      "route": "/how-it-works",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "How It Works",
+          "path": null
+        }
+      ],
+      "lede": "No disruption, no system change, no leap of faith. It starts with a free, written review of where your revenue stands today — and every step after that is mapped before it happens."
+    },
+    "home": {
+      "route": "/",
+      "crumbs": [],
+      "lede": ""
+    },
+    "pricing": {
+      "route": "/pricing",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Pricing",
+          "path": null
+        }
+      ],
+      "lede": "Tiered pricing based on your monthly collections — 4.99% up to $50,000, 3.99% from $50,000–$150,000, and 2.99% over $150,000. You only pay when you get paid, with no setup surprises."
+    },
+    "svc-ar-followup": {
+      "route": "/services/ar-follow-up",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Medical Billing Services",
+          "path": "/services"
+        },
+        {
+          "name": "A/R Follow-Up",
+          "path": null
+        }
+      ],
+      "lede": "Systematic follow-up on everything you are owed, organized by aging bucket — payer calls, claim-status tracking and persistent work until every balance is resolved."
+    },
+    "svc-audit": {
+      "route": "/services/billing-audit",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Medical Billing Services",
+          "path": "/services"
+        },
+        {
+          "name": "Medical Billing Audit",
+          "path": null
+        }
+      ],
+      "lede": "A structured, independent review of your billing operation — claims, coding, denials and aging A/R — with the findings in writing, whether you work with us afterwards or not."
+    },
+    "svc-clearinghouse": {
+      "route": "/services/clearinghouse",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Medical Billing Services",
+          "path": "/services"
+        },
+        {
+          "name": "Clearinghouse Services",
+          "path": null
+        }
+      ],
+      "lede": "One reliable connection between your practice and every payer: claims scrubbed and polished before they go out, submitted instantly, and tracked until the payer confirms receipt."
+    },
+    "svc-credentialing": {
+      "route": "/services/credentialing",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Medical Billing Services",
+          "path": "/services"
+        },
+        {
+          "name": "Credentialing & Payer Enrollment",
+          "path": null
+        }
+      ],
+      "lede": "Provider applications, CAQH profile management and re-credentialing timelines tracked for you — so enrollment gaps never quietly stop your claims from being paid."
+    },
+    "svc-denials": {
+      "route": "/services/denial-management",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Medical Billing Services",
+          "path": "/services"
+        },
+        {
+          "name": "Denial Management",
+          "path": null
+        }
+      ],
+      "lede": "Every denial gets a root-cause review, a correction, and an appeal where it is warranted — plus prevention work upstream, so the same denial stops coming back."
+    },
+    "svc-eligibility": {
+      "route": "/services/eligibility-verification",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Medical Billing Services",
+          "path": "/services"
+        },
+        {
+          "name": "Eligibility & Benefits Verification",
+          "path": null
+        }
+      ],
+      "lede": "Coverage, copay and deductible verified before the visit, with prior-authorization support where a payer requires it — so eligibility problems are caught before they become denials."
+    },
+    "svc-seo": {
+      "route": "/services/healthcare-seo",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Medical Billing Services",
+          "path": "/services"
+        },
+        {
+          "name": "Healthcare SEO",
+          "path": null
+        }
+      ],
+      "lede": "Search engine optimization built specifically for medical practices: when patients in your area search for the care you provide, your practice is the one they find — and the one they book."
+    },
+    "svc-billing": {
+      "route": "/services/medical-billing",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Medical Billing Services",
+          "path": "/services"
+        },
+        {
+          "name": "Medical Billing",
+          "path": null
+        }
+      ],
+      "lede": "The complete day-to-day billing engine for your practice: charges entered, claims scrubbed and submitted, payments posted, and patients billed — accurately and on schedule, inside your existing EHR."
+    },
+    "svc-coding": {
+      "route": "/services/medical-coding",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Medical Billing Services",
+          "path": "/services"
+        },
+        {
+          "name": "Medical Coding",
+          "path": null
+        }
+      ],
+      "lede": "ICD-10, CPT and HCPCS coding reviewed against your documentation and each payer's rules — so every claim reflects exactly what was done and is paid what it is worth."
+    },
+    "services": {
+      "route": "/services",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Services",
+          "path": null
+        }
+      ],
+      "lede": "Take one service or hand us the full cycle. Each one is built around the same principle: get it right before the claim goes out — so it gets paid the first time."
+    },
+    "svc-rcm": {
+      "route": "/services/revenue-cycle-management",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Medical Billing Services",
+          "path": "/services"
+        },
+        {
+          "name": "Full Revenue Cycle Management",
+          "path": null
+        }
+      ],
+      "lede": "End-to-end revenue cycle management: eligibility before the visit, coding, submission, denial management, A/R follow-up, payment posting and reporting — one team, no gaps between steps."
+    },
+    "sol-platform": {
+      "route": "/solutions/billing-platform",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Solutions",
+          "path": "/solutions"
+        },
+        {
+          "name": "Medexa Billing Platform",
+          "path": null
+        }
+      ],
+      "lede": "The working platform behind our billing service: electronic claims submission, a real-time reporting dashboard, automated workflows, patient invoicing and appointment reminders — all in one place."
+    },
+    "sol-clearinghouse": {
+      "route": "/solutions/clearinghouse",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Solutions",
+          "path": "/solutions"
+        },
+        {
+          "name": "Clearinghouse",
+          "path": null
+        }
+      ],
+      "lede": "Our clearinghouse connection scrubs and polishes every claim, submits it instantly, checks eligibility, and feeds payment posting automatically — one pipe between you and every payer."
+    },
+    "solutions": {
+      "route": "/solutions",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Solutions",
+          "path": null
+        }
+      ],
+      "lede": "Our Solutions are the technology layer of Medexa: the billing platform our team works on, the clearinghouse connection your claims travel through, and a simple promise about your own software — you keep it, we plug into it."
+    },
+    "sol-practice": {
+      "route": "/solutions/practice-software",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Solutions",
+          "path": "/solutions"
+        },
+        {
+          "name": "Practice Software",
+          "path": null
+        }
+      ],
+      "lede": "You do not need new software to work with us. Our platform is EHR- and PMS-friendly: we connect to the practice software you already use and fit our workflow around it."
+    },
+    "specialties": {
+      "route": "/specialties",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Specialties",
+          "path": null
+        }
+      ],
+      "lede": "Every specialty has its own codes, modifiers, and payer quirks. We match our coding and denial work to the rules of yours — search below to find yours."
+    },
+    "why": {
+      "route": "/why-us",
+      "crumbs": [
+        {
+          "name": "Home",
+          "path": "/"
+        },
+        {
+          "name": "Why Us",
+          "path": null
+        }
+      ],
+      "lede": "You should never have to wonder what your billing company did this week. Here's how we work — and how we're different from the typical billing service."
+    }
+  },
+  "faq": [
+    {
+      "q": "What is the difference between medical billing and RCM?",
+      "a": "Medical billing is one part of the picture: preparing, submitting, and posting claims. Revenue cycle management (RCM) covers the whole financial journey of a patient visit — eligibility verification before the visit, coding, claim submission, denial management, A/R follow-up, payment posting, and reporting. Medexa Care Solutions handles the full cycle, so the gaps between steps — where revenue usually leaks — are covered."
+    },
+    {
+      "q": "Do you work with our EHR?",
+      "a": "Yes — our approach is to work inside your existing EHR and clearinghouse rather than asking you to change systems. During onboarding we set up secure access and fit our workflow to how your practice already documents and schedules. You keep your system; we handle the billing inside it."
+    },
+    {
+      "q": "How long does onboarding take?",
+      "a": "It depends mainly on payer setup and whether any credentialing or enrollment work is needed, which varies by practice. On your audit call, we'll map out your specific timeline — what we need from you, what payers need from us — so you know exactly what to expect before anything goes live."
+    },
+    {
+      "q": "Which specialties do you serve?",
+      "a": "We work with independent practices and small groups across specialties including Family Medicine, Internal Medicine, Pediatrics, Cardiology, Orthopedics, Dermatology, Behavioral Health, Physical Therapy, Urgent Care, Gastroenterology, Nephrology, and Pain Management. See the Specialties page for detail — and if yours isn't listed, ask us; if we're not the right fit, we'll say so."
+    },
+    {
+      "q": "How much does billing cost?",
+      "a": "Our billing is priced on a tiered percentage of your monthly collections — rates as low as 2.99% of collections. Up to $50,000/month in collections is 4.99%; $50,000–$150,000 is 3.99%; and over $150,000 is 2.99%. It is a pay-for-paid model: the percentage applies only to money actually collected for you, so you only pay when you get paid. Send us your monthly collections through the pricing form and we will confirm your tier and exact rate in writing — with no obligation to proceed."
+    },
+    {
+      "q": "Do you require a long-term contract?",
+      "a": "We aim for flexible engagements that fit your practice rather than locking you in. The exact terms depend on the services you choose, and we'll walk through them openly on your audit call — before you sign anything — so there are no surprises."
+    },
+    {
+      "q": "Is patient data secure? How do you handle HIPAA?",
+      "a": "Protecting patient information is built into how we work. A Business Associate Agreement (BAA) is signed before any patient information is accessed, access is limited to what's needed for your billing, and our processes are designed to be HIPAA-conscious throughout — in system access, communication, and reporting."
+    },
+    {
+      "q": "Can we take AI Services without your Medical Billing services?",
+      "a": "Yes — that is exactly how it is set up. Medical Billing and AI Services are two separate service lines on this one website. AI Services — complete AI systems for healthcare, across six capabilities: Complete AI Hospital Management, AI Clinic Management, Medical Research & Data, Patient Journey Automation, Hospital Operations & Administration, and Custom AI Solutions — can be taken entirely on their own, with their own scope and quote. Many facilities start with one capability and grow into the full system later."
+    },
+    {
+      "q": "Will your AI Services replace our staff or our current systems?",
+      "a": "No. Our AI Services are built around how your facility already runs and the systems you already use. The AI takes over routine operations, coordination, records and administration — the everyday manual work — while anything urgent, clinical or sensitive stays with your people. Your team keeps control; the system handles the volume."
+    },
+    {
+      "q": "How much do AI Services cost?",
+      "a": "It depends on scope — running one clinic on an AI system is a very different project from a complete AI system for a full hospital. After a free AI consultation, you'll receive a written plan with an exact quote before any work begins. No build starts without your approval of that plan."
+    }
+  ]
+}

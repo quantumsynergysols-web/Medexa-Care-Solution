@@ -8,7 +8,7 @@ export default function Footer() {
 <div className="foot-grid">
 <div>
 <Link href="/" className="brand" aria-label="Medexa Care Solutions — home"><Image src="/logo.png" alt="Medexa Care Solutions" width={1804} height={728} /></Link>
-<p className="tagline">{"Your Practice Earned It. We Make Sure You Collect It. Two separate services: Medical Billing & RCM for US practices — and AI Services for hospitals, medical centres, clinics & practices."}</p>
+<p className="tagline">{"Your Practice Earned It. We Make Sure You Collect It. Two separate services: Medical Billing & RCM for US practices — and AI Services for hospitals, medical centers, clinics & practices."}</p>
 </div>
 <div>
 <h4>{"Pages"}</h4>

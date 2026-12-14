@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import Link from "next/link";
 import { ContactForm } from "@/components/LeadForms";
+import PageSchema from "@/components/StructuredData";
 import { pageMetadata } from "@/lib/site";
 
 export const metadata = pageMetadata("svc-credentialing");
@@ -8,6 +9,7 @@ export const metadata = pageMetadata("svc-credentialing");
 export default function SvcCredentialingPage() {
   return (
     <>
+<PageSchema id="svc-credentialing" />
 <div className="page active" data-page="svc-credentialing">
 <section className="page-hero">
 <div className="grid-bg" aria-hidden="true"></div>
@@ -27,7 +29,7 @@ export default function SvcCredentialingPage() {
 <div className="sec-head reveal">
 <p className="kicker">{"What this service is"}</p>
 <h2>{"Credentialing & Payer Enrollment — explained plainly"}</h2>
-<p>{"Credentialing and payer enrollment are how providers become authorised to bill each payer. When an application stalls or a re-credentialing deadline is missed, claims can be denied or held even though the care was delivered correctly. We manage applications, profiles and deadlines end to end so that never happens quietly."}</p>
+<p>{"Credentialing and payer enrollment are how providers become authorized to bill each payer. When an application stalls or a re-credentialing deadline is missed, claims can be denied or held even though the care was delivered correctly. We manage applications, profiles and deadlines end to end so that never happens quietly."}</p>
 </div>
 <div className="detail-grid">
 <div className="detail-card reveal"><h3>{"What it does for you"}</h3><p>{"Providers are enrolled correctly and on time, re-credentialing never lapses unnoticed, and you have one clear view of every provider's status with every payer."}</p></div>

@@ -1,4 +1,10 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: { absolute: "Page not found | Medexa Care Solutions" },
+  robots: { index: false },
+};
 
 export default function NotFound() {
   return (

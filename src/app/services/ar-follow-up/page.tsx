@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import Link from "next/link";
 import { ContactForm } from "@/components/LeadForms";
+import PageSchema from "@/components/StructuredData";
 import { pageMetadata } from "@/lib/site";
 
 export const metadata = pageMetadata("svc-ar-followup");
@@ -8,6 +9,7 @@ export const metadata = pageMetadata("svc-ar-followup");
 export default function SvcArFollowupPage() {
   return (
     <>
+<PageSchema id="svc-ar-followup" />
 <div className="page active" data-page="svc-ar-followup">
 <section className="page-hero">
 <div className="grid-bg" aria-hidden="true"></div>
@@ -15,7 +17,7 @@ export default function SvcArFollowupPage() {
 <nav className="crumbs" aria-label="Breadcrumb"><Link href="/">{"Home"}</Link><span className="sep">{"/"}</span><Link href="/services">{"Medical Billing Services"}</Link><span className="sep">{"/"}</span><span className="cur">{"A/R Follow-Up"}</span></nav>
 <p className="kicker">{"Medical Billing · Service Detail"}</p>
 <h1>{"A/R Follow-Up — "}<span className="hl">{"old balances worked, not abandoned"}</span></h1>
-<p className="lede">{"Systematic follow-up on everything you are owed, organised by aging bucket — payer calls, claim-status tracking and persistent work until every balance is resolved."}</p>
+<p className="lede">{"Systematic follow-up on everything you are owed, organized by aging bucket — payer calls, claim-status tracking and persistent work until every balance is resolved."}</p>
 <div className="hero-ctas-row">
 <Link href="/contact" className="btn btn-glow">{"Get a Free Billing Audit"}</Link>{" "}
 <Link href="/services" className="btn btn-ghost">{"Back to Medical Billing Services"}</Link>
@@ -30,7 +32,7 @@ export default function SvcArFollowupPage() {
 <p>{"Accounts Receivable (A/R) is the money payers and patients owe you for care already delivered. As balances age, they get harder to collect — which is why A/R cannot be worked 'when there is time'. We work your A/R on a disciplined rhythm, oldest risk first, with payer calls and claim-status checks until each balance is paid, corrected or honestly resolved."}</p>
 </div>
 <div className="detail-grid">
-<div className="detail-card reveal"><h3>{"What it does for you"}</h3><p>{"Days in A/R come down, old balances stop ageing into write-offs, and you can see — in plain reports — exactly what is outstanding, what is being worked, and what came in."}</p></div>
+<div className="detail-card reveal"><h3>{"What it does for you"}</h3><p>{"Days in A/R come down, old balances stop aging into write-offs, and you can see — in plain reports — exactly what is outstanding, what is being worked, and what came in."}</p></div>
 <div className="detail-card reveal" style={{ "--d": ".08s" } as CSSProperties}><h3>{"Who it is for"}</h3><p>{"Practices with growing 90+ day balances, a front desk with no time for payer calls, or no clear picture of what is actually owed."}</p></div>
 </div>
 <div style={{ height: "48px" } as CSSProperties}></div>
@@ -39,7 +41,7 @@ export default function SvcArFollowupPage() {
 <h2>{"How A/R Follow-Up works, day to day"}</h2>
 <p>{"No black box — this is exactly what happens once the service is running."}</p>
 </div>
-<div className="plain-steps"><div className="plain-step reveal"><span className="how-num">{"How it works · 1"}</span><b>{"Worked by aging bucket"}</b><p>{"Balances are prioritised by age and risk — the oldest, most at-risk money gets attention first, not last."}</p></div><div className="plain-step reveal"><span className="how-num">{"How it works · 2"}</span><b>{"Payers chased, claims tracked"}</b><p>{"We call payers, check claim status, and document every follow-up — nothing depends on one person's memory."}</p></div><div className="plain-step reveal"><span className="how-num">{"How it works · 3"}</span><b>{"Reported in plain language"}</b><p>{"Your reports show A/R by bucket, what was worked, and what was collected — so progress is visible, not promised."}</p></div></div>
+<div className="plain-steps"><div className="plain-step reveal"><span className="how-num">{"How it works · 1"}</span><b>{"Worked by aging bucket"}</b><p>{"Balances are prioritized by age and risk — the oldest, most at-risk money gets attention first, not last."}</p></div><div className="plain-step reveal"><span className="how-num">{"How it works · 2"}</span><b>{"Payers chased, claims tracked"}</b><p>{"We call payers, check claim status, and document every follow-up — nothing depends on one person's memory."}</p></div><div className="plain-step reveal"><span className="how-num">{"How it works · 3"}</span><b>{"Reported in plain language"}</b><p>{"Your reports show A/R by bucket, what was worked, and what was collected — so progress is visible, not promised."}</p></div></div>
 <div style={{ height: "48px" } as CSSProperties}></div>
 <div className="sec-head reveal">
 <p className="kicker">{"What's included"}</p>

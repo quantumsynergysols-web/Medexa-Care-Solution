@@ -5,7 +5,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { LEGACY_ANCHORS, PAGES } from "@/lib/site";
 
 /**
- * Page-level behaviour carried over from the prototype:
+ * Page-level behavior carried over from the prototype:
  *  - staggered reveal of .reveal / .reveal-l / .reveal-r elements on every page change
  *  - redirect of old hash links (#/services, #audit-form …) to the new clean URLs
  */

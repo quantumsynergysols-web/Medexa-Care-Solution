@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import Link from "next/link";
 import { ContactForm } from "@/components/LeadForms";
+import PageSchema from "@/components/StructuredData";
 import { pageMetadata } from "@/lib/site";
 
 export const metadata = pageMetadata("ai-hospital");
@@ -8,6 +9,7 @@ export const metadata = pageMetadata("ai-hospital");
 export default function AiHospitalPage() {
   return (
     <>
+<PageSchema id="ai-hospital" />
 <div className="page active" data-page="ai-hospital">
 <section className="page-hero">
 <div className="grid-bg" aria-hidden="true"></div>
@@ -39,7 +41,7 @@ export default function AiHospitalPage() {
 <h2>{"How Complete AI Hospital Management works, day to day"}</h2>
 <p>{"No black box — this is exactly what happens once the service is running."}</p>
 </div>
-<div className="plain-steps"><div className="plain-step reveal"><span className="how-num">{"How it works · 1"}</span><b>{"One system across the hospital"}</b><p>{"Front desk, departments and administration work inside one connected AI system — a patient, a record or a task never has to be re-entered or chased between desks."}</p></div><div className="plain-step reveal"><span className="how-num">{"How it works · 2"}</span><b>{"Departments coordinated automatically"}</b><p>{"Handovers, requests and routine coordination between departments are handled by the system, with staff stepping in where judgement is needed."}</p></div><div className="plain-step reveal"><span className="how-num">{"How it works · 3"}</span><b>{"Leadership sees the whole picture"}</b><p>{"Management reporting is generated from live operational data — patient flow, workload and bottlenecks visible without manual report-building."}</p></div></div>
+<div className="plain-steps"><div className="plain-step reveal"><span className="how-num">{"How it works · 1"}</span><b>{"One system across the hospital"}</b><p>{"Front desk, departments and administration work inside one connected AI system — a patient, a record or a task never has to be re-entered or chased between desks."}</p></div><div className="plain-step reveal"><span className="how-num">{"How it works · 2"}</span><b>{"Departments coordinated automatically"}</b><p>{"Handovers, requests and routine coordination between departments are handled by the system, with staff stepping in where judgment is needed."}</p></div><div className="plain-step reveal"><span className="how-num">{"How it works · 3"}</span><b>{"Leadership sees the whole picture"}</b><p>{"Management reporting is generated from live operational data — patient flow, workload and bottlenecks visible without manual report-building."}</p></div></div>
 <div style={{ height: "48px" } as CSSProperties}></div>
 <div className="sec-head reveal">
 <p className="kicker">{"What's included"}</p>

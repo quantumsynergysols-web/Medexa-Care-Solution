@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import Link from "next/link";
 import { ContactForm } from "@/components/LeadForms";
+import PageSchema from "@/components/StructuredData";
 import { pageMetadata } from "@/lib/site";
 
 export const metadata = pageMetadata("ai-clinic");
@@ -8,6 +9,7 @@ export const metadata = pageMetadata("ai-clinic");
 export default function AiClinicPage() {
   return (
     <>
+<PageSchema id="ai-clinic" />
 <div className="page active" data-page="ai-clinic">
 <section className="page-hero">
 <div className="grid-bg" aria-hidden="true"></div>
@@ -31,7 +33,7 @@ export default function AiClinicPage() {
 </div>
 <div className="detail-grid">
 <div className="detail-card reveal"><h3>{"What it does for you"}</h3><p>{"Less admin per clinic, consistent patient experience across locations, and one clear view of the whole group — without adding management headcount as you grow."}</p></div>
-<div className="detail-card reveal" style={{ "--d": ".08s" } as CSSProperties}><h3>{"Who it is for"}</h3><p>{"Single clinics that want hospital-grade organisation, and clinic groups or chains that need every branch managed together, consistently."}</p></div>
+<div className="detail-card reveal" style={{ "--d": ".08s" } as CSSProperties}><h3>{"Who it is for"}</h3><p>{"Single clinics that want hospital-grade organization, and clinic groups or chains that need every branch managed together, consistently."}</p></div>
 </div>
 <div style={{ height: "48px" } as CSSProperties}></div>
 <div className="sec-head reveal">

@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 
-/** FAQ page behaviour: single-open accordion and live search over question, answer and hidden keywords. */
+/** FAQ page behavior: single-open accordion and live search over question, answer and hidden keywords. */
 export default function FaqFx() {
   useEffect(() => {
     const root = document.querySelector<HTMLElement>('[data-page="faq"]');
@@ -56,6 +56,14 @@ export default function FaqFx() {
           title.style.display = list?.querySelector(".faq:not(.hidden-faq)") ? "" : "none";
         });
         empty?.classList.toggle("show", visible === 0);
+        const status = root.querySelector<HTMLElement>("#faqStatus");
+        if (status) {
+          status.textContent = !q
+            ? ""
+            : visible === 0
+              ? "No question matches that search."
+              : `${visible} ${visible === 1 ? "question" : "questions"} found.`;
+        }
       },
       { signal },
     );

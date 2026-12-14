@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import Link from "next/link";
 import { ContactForm } from "@/components/LeadForms";
+import PageSchema from "@/components/StructuredData";
 import { pageMetadata } from "@/lib/site";
 
 export const metadata = pageMetadata("ai-journey");
@@ -8,6 +9,7 @@ export const metadata = pageMetadata("ai-journey");
 export default function AiJourneyPage() {
   return (
     <>
+<PageSchema id="ai-journey" />
 <div className="page active" data-page="ai-journey">
 <section className="page-hero">
 <div className="grid-bg" aria-hidden="true"></div>
@@ -31,7 +33,7 @@ export default function AiJourneyPage() {
 </div>
 <div className="detail-grid">
 <div className="detail-card reveal"><h3>{"What it does for you"}</h3><p>{"More inquiries become appointments, fewer patients disappear after the first visit, and follow-up and recalls happen reliably — without your team manually chasing every step."}</p></div>
-<div className="detail-card reveal" style={{ "--d": ".08s" } as CSSProperties}><h3>{"Who it is for"}</h3><p>{"Hospitals, medical centres and clinics that lose patients between inquiry, appointment and follow-up — or whose follow-up depends entirely on staff memory."}</p></div>
+<div className="detail-card reveal" style={{ "--d": ".08s" } as CSSProperties}><h3>{"Who it is for"}</h3><p>{"Hospitals, medical centers and clinics that lose patients between inquiry, appointment and follow-up — or whose follow-up depends entirely on staff memory."}</p></div>
 </div>
 <div style={{ height: "48px" } as CSSProperties}></div>
 <div className="sec-head reveal">

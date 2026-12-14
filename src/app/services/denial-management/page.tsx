@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import Link from "next/link";
 import { ContactForm } from "@/components/LeadForms";
+import PageSchema from "@/components/StructuredData";
 import { pageMetadata } from "@/lib/site";
 
 export const metadata = pageMetadata("svc-denials");
@@ -8,6 +9,7 @@ export const metadata = pageMetadata("svc-denials");
 export default function SvcDenialsPage() {
   return (
     <>
+<PageSchema id="svc-denials" />
 <div className="page active" data-page="svc-denials">
 <section className="page-hero">
 <div className="grid-bg" aria-hidden="true"></div>
@@ -27,7 +29,7 @@ export default function SvcDenialsPage() {
 <div className="sec-head reveal">
 <p className="kicker">{"What this service is"}</p>
 <h2>{"Denial Management — explained plainly"}</h2>
-<p>{"A denial is a payer refusing to pay a claim — for coding, eligibility, authorisation, documentation or a dozen other reasons. Left unworked, denials quietly become lost revenue. Our Denial Management service works every denial to a resolution and then fixes the cause, so denial volume falls over time instead of repeating."}</p>
+<p>{"A denial is a payer refusing to pay a claim — for coding, eligibility, authorization, documentation or a dozen other reasons. Left unworked, denials quietly become lost revenue. Our Denial Management service works every denial to a resolution and then fixes the cause, so denial volume falls over time instead of repeating."}</p>
 </div>
 <div className="detail-grid">
 <div className="detail-card reveal"><h3>{"What it does for you"}</h3><p>{"You recover money that would otherwise be written off, and your denial rate trends down month by month because the root causes — not just the symptoms — are fixed."}</p></div>
@@ -39,7 +41,7 @@ export default function SvcDenialsPage() {
 <h2>{"How Denial Management works, day to day"}</h2>
 <p>{"No black box — this is exactly what happens once the service is running."}</p>
 </div>
-<div className="plain-steps"><div className="plain-step reveal"><span className="how-num">{"How it works · 1"}</span><b>{"Root cause first"}</b><p>{"Each denial is categorised by its real cause — coding, eligibility, authorisation, timely filing or payer error — before anything is resubmitted."}</p></div><div className="plain-step reveal"><span className="how-num">{"How it works · 2"}</span><b>{"Correct and appeal"}</b><p>{"Correctable claims are fixed and resubmitted; wrongly denied claims are appealed with the documentation the payer needs."}</p></div><div className="plain-step reveal"><span className="how-num">{"How it works · 3"}</span><b>{"Prevention upstream"}</b><p>{"Recurring causes are fixed at the source — in eligibility checks, coding or documentation — and tracked in your reports."}</p></div></div>
+<div className="plain-steps"><div className="plain-step reveal"><span className="how-num">{"How it works · 1"}</span><b>{"Root cause first"}</b><p>{"Each denial is categorized by its real cause — coding, eligibility, authorization, timely filing or payer error — before anything is resubmitted."}</p></div><div className="plain-step reveal"><span className="how-num">{"How it works · 2"}</span><b>{"Correct and appeal"}</b><p>{"Correctable claims are fixed and resubmitted; wrongly denied claims are appealed with the documentation the payer needs."}</p></div><div className="plain-step reveal"><span className="how-num">{"How it works · 3"}</span><b>{"Prevention upstream"}</b><p>{"Recurring causes are fixed at the source — in eligibility checks, coding or documentation — and tracked in your reports."}</p></div></div>
 <div style={{ height: "48px" } as CSSProperties}></div>
 <div className="sec-head reveal">
 <p className="kicker">{"What's included"}</p>

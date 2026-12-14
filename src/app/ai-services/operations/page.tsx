@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import Link from "next/link";
 import { ContactForm } from "@/components/LeadForms";
+import PageSchema from "@/components/StructuredData";
 import { pageMetadata } from "@/lib/site";
 
 export const metadata = pageMetadata("ai-operations");
@@ -8,6 +9,7 @@ export const metadata = pageMetadata("ai-operations");
 export default function AiOperationsPage() {
   return (
     <>
+<PageSchema id="ai-operations" />
 <div className="page active" data-page="ai-operations">
 <section className="page-hero">
 <div className="grid-bg" aria-hidden="true"></div>
@@ -31,7 +33,7 @@ export default function AiOperationsPage() {
 </div>
 <div className="detail-grid">
 <div className="detail-card reveal"><h3>{"What it does for you"}</h3><p>{"Staff hours return to patient-facing work, documents and records stop getting lost between desks, and routine reporting produces itself — accurately and on time."}</p></div>
-<div className="detail-card reveal" style={{ "--d": ".08s" } as CSSProperties}><h3>{"Who it is for"}</h3><p>{"Hospitals, medical centres and clinics whose skilled staff spend their day on paperwork, coordination and manual reporting instead of patients."}</p></div>
+<div className="detail-card reveal" style={{ "--d": ".08s" } as CSSProperties}><h3>{"Who it is for"}</h3><p>{"Hospitals, medical centers and clinics whose skilled staff spend their day on paperwork, coordination and manual reporting instead of patients."}</p></div>
 </div>
 <div style={{ height: "48px" } as CSSProperties}></div>
 <div className="sec-head reveal">
@@ -48,7 +50,7 @@ export default function AiOperationsPage() {
 </div>
 <div className="detail-grid">
 <div className="detail-card reveal"><ul className="check-list"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span>{"Staff workflow automation across departments"}</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span>{"Records and document handling by AI"}</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span>{"Forms and routine paperwork automated"}</span></li></ul></div>
-<div className="detail-card reveal" style={{ "--d": ".08s" } as CSSProperties}><ul className="check-list"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span>{"Operational and management reporting generated automatically"}</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span>{"Administrative processes connected across the facility"}</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span>{"Team training and ongoing optimisation"}</span></li></ul></div>
+<div className="detail-card reveal" style={{ "--d": ".08s" } as CSSProperties}><ul className="check-list"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span>{"Operational and management reporting generated automatically"}</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span>{"Administrative processes connected across the facility"}</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span>{"Team training and ongoing optimization"}</span></li></ul></div>
 </div>
 <div style={{ height: "48px" } as CSSProperties}></div>
 <div className="ai-process reveal">

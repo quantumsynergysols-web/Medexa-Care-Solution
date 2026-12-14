@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import Link from "next/link";
 import { ContactForm } from "@/components/LeadForms";
+import PageSchema from "@/components/StructuredData";
 import { pageMetadata } from "@/lib/site";
 
 export const metadata = pageMetadata("svc-eligibility");
@@ -8,6 +9,7 @@ export const metadata = pageMetadata("svc-eligibility");
 export default function SvcEligibilityPage() {
   return (
     <>
+<PageSchema id="svc-eligibility" />
 <div className="page active" data-page="svc-eligibility">
 <section className="page-hero">
 <div className="grid-bg" aria-hidden="true"></div>
@@ -15,7 +17,7 @@ export default function SvcEligibilityPage() {
 <nav className="crumbs" aria-label="Breadcrumb"><Link href="/">{"Home"}</Link><span className="sep">{"/"}</span><Link href="/services">{"Medical Billing Services"}</Link><span className="sep">{"/"}</span><span className="cur">{"Eligibility & Benefits Verification"}</span></nav>
 <p className="kicker">{"Medical Billing · Service Detail"}</p>
 <h1>{"Eligibility Verification — "}<span className="hl">{"no surprises after the visit"}</span></h1>
-<p className="lede">{"Coverage, copay and deductible verified before the visit, with prior-authorisation support where a payer requires it — so eligibility problems are caught before they become denials."}</p>
+<p className="lede">{"Coverage, copay and deductible verified before the visit, with prior-authorization support where a payer requires it — so eligibility problems are caught before they become denials."}</p>
 <div className="hero-ctas-row">
 <Link href="/contact" className="btn btn-glow">{"Get a Free Billing Audit"}</Link>{" "}
 <Link href="/services" className="btn btn-ghost">{"Back to Medical Billing Services"}</Link>
@@ -27,10 +29,10 @@ export default function SvcEligibilityPage() {
 <div className="sec-head reveal">
 <p className="kicker">{"What this service is"}</p>
 <h2>{"Eligibility & Benefits Verification — explained plainly"}</h2>
-<p>{"Eligibility & Benefits Verification confirms, before a patient is seen, that their coverage is active, what their benefits cover, and what they will owe. Many denials are decided before the visit even happens — lapsed coverage, a missing referral, a required prior authorisation. This service checks all of it up front."}</p>
+<p>{"Eligibility & Benefits Verification confirms, before a patient is seen, that their coverage is active, what their benefits cover, and what they will owe. Many denials are decided before the visit even happens — lapsed coverage, a missing referral, a required prior authorization. This service checks all of it up front."}</p>
 </div>
 <div className="detail-grid">
-<div className="detail-card reveal"><h3>{"What it does for you"}</h3><p>{"Fewer eligibility denials, accurate copay collection at the front desk, and no more discovering after the visit that coverage had lapsed or an authorisation was needed."}</p></div>
+<div className="detail-card reveal"><h3>{"What it does for you"}</h3><p>{"Fewer eligibility denials, accurate copay collection at the front desk, and no more discovering after the visit that coverage had lapsed or an authorization was needed."}</p></div>
 <div className="detail-card reveal" style={{ "--d": ".08s" } as CSSProperties}><h3>{"Who it is for"}</h3><p>{"Every practice — especially high-volume, urgent-care and procedure-based practices where a single missed check can mean an unpaid visit."}</p></div>
 </div>
 <div style={{ height: "48px" } as CSSProperties}></div>
@@ -39,7 +41,7 @@ export default function SvcEligibilityPage() {
 <h2>{"How Eligibility & Benefits Verification works, day to day"}</h2>
 <p>{"No black box — this is exactly what happens once the service is running."}</p>
 </div>
-<div className="plain-steps"><div className="plain-step reveal"><span className="how-num">{"How it works · 1"}</span><b>{"Checked before every visit"}</b><p>{"Active coverage, benefits, copay and deductible are verified ahead of the appointment, not after the claim."}</p></div><div className="plain-step reveal"><span className="how-num">{"How it works · 2"}</span><b>{"Authorisations flagged early"}</b><p>{"Services that need prior authorisation or a referral are identified in advance, with support to get them in place."}</p></div><div className="plain-step reveal"><span className="how-num">{"How it works · 3"}</span><b>{"Front desk gets clear answers"}</b><p>{"Your team sees a simple result per patient — covered, what is owed, and anything that needs attention before the visit."}</p></div></div>
+<div className="plain-steps"><div className="plain-step reveal"><span className="how-num">{"How it works · 1"}</span><b>{"Checked before every visit"}</b><p>{"Active coverage, benefits, copay and deductible are verified ahead of the appointment, not after the claim."}</p></div><div className="plain-step reveal"><span className="how-num">{"How it works · 2"}</span><b>{"Authorizations flagged early"}</b><p>{"Services that need prior authorization or a referral are identified in advance, with support to get them in place."}</p></div><div className="plain-step reveal"><span className="how-num">{"How it works · 3"}</span><b>{"Front desk gets clear answers"}</b><p>{"Your team sees a simple result per patient — covered, what is owed, and anything that needs attention before the visit."}</p></div></div>
 <div style={{ height: "48px" } as CSSProperties}></div>
 <div className="sec-head reveal">
 <p className="kicker">{"What's included"}</p>
@@ -48,7 +50,7 @@ export default function SvcEligibilityPage() {
 </div>
 <div className="detail-grid">
 <div className="detail-card reveal"><ul className="check-list"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span>{"Active coverage verification before visits"}</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span>{"Benefits, copay and deductible confirmation"}</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span>{"Referral requirements identified in advance"}</span></li></ul></div>
-<div className="detail-card reveal" style={{ "--d": ".08s" } as CSSProperties}><ul className="check-list"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span>{"Prior-authorisation support where required"}</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span>{"Clear per-patient results for your front desk"}</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span>{"Eligibility issues flagged before they become denials"}</span></li></ul></div>
+<div className="detail-card reveal" style={{ "--d": ".08s" } as CSSProperties}><ul className="check-list"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span>{"Prior-authorization support where required"}</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span>{"Clear per-patient results for your front desk"}</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span>{"Eligibility issues flagged before they become denials"}</span></li></ul></div>
 </div>
 <div style={{ height: "48px" } as CSSProperties}></div>
 <div className="ai-process reveal">

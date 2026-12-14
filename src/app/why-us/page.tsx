@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import Link from "next/link";
 import { ContactForm } from "@/components/LeadForms";
+import PageSchema from "@/components/StructuredData";
 import { pageMetadata } from "@/lib/site";
 
 export const metadata = pageMetadata("why");
@@ -8,6 +9,7 @@ export const metadata = pageMetadata("why");
 export default function WhyPage() {
   return (
     <>
+<PageSchema id="why" />
 <div className="page active" data-page="why">
 <section className="page-hero">
 <div className="grid-bg" aria-hidden="true"></div>

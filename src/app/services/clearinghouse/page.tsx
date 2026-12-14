@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import Link from "next/link";
 import { ContactForm } from "@/components/LeadForms";
+import PageSchema from "@/components/StructuredData";
 import { pageMetadata } from "@/lib/site";
 
 export const metadata = pageMetadata("svc-clearinghouse");
@@ -8,6 +9,7 @@ export const metadata = pageMetadata("svc-clearinghouse");
 export default function SvcClearinghousePage() {
   return (
     <>
+<PageSchema id="svc-clearinghouse" />
 <div className="page active" data-page="svc-clearinghouse">
 <section className="page-hero">
 <div className="grid-bg" aria-hidden="true"></div>

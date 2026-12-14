@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import Link from "next/link";
 import { ContactForm } from "@/components/LeadForms";
+import PageSchema from "@/components/StructuredData";
 import { pageMetadata } from "@/lib/site";
 
 export const metadata = pageMetadata("ai-custom");
@@ -8,6 +9,7 @@ export const metadata = pageMetadata("ai-custom");
 export default function AiCustomPage() {
   return (
     <>
+<PageSchema id="ai-custom" />
 <div className="page active" data-page="ai-custom">
 <section className="page-hero">
 <div className="grid-bg" aria-hidden="true"></div>
@@ -15,7 +17,7 @@ export default function AiCustomPage() {
 <nav className="crumbs" aria-label="Breadcrumb"><Link href="/">{"Home"}</Link><span className="sep">{"/"}</span><Link href="/ai-services">{"AI Services"}</Link><span className="sep">{"/"}</span><span className="cur">{"Custom AI Solutions for Healthcare"}</span></nav>
 <p className="kicker">{"AI Services · Service Detail"}</p>
 <h1>{"Custom AI Solutions — "}<span className="hl">{"if it's medical and it's AI, we can build it"}</span></h1>
-<p className="lede">{"Don't see what you need? Any medical-related AI service — for a hospital, a medical centre, a clinic or a research team — designed and built around your exact requirement."}</p>
+<p className="lede">{"Don't see what you need? Any medical-related AI service — for a hospital, a medical center, a clinic or a research team — designed and built around your exact requirement."}</p>
 <div className="hero-ctas-row">
 <Link href="/contact" className="btn btn-glow">{"Book a Free AI Consultation"}</Link>{" "}
 <Link href="/ai-services" className="btn btn-ghost">{"Back to AI Services"}</Link>
@@ -31,7 +33,7 @@ export default function AiCustomPage() {
 </div>
 <div className="detail-grid">
 <div className="detail-card reveal"><h3>{"What it does for you"}</h3><p>{"You are not limited to a menu. You get an AI system shaped around your facility's actual problem — with the same discipline as our standard services: written plan, staged build, staff testing, training and ongoing support."}</p></div>
-<div className="detail-card reveal" style={{ "--d": ".08s" } as CSSProperties}><h3>{"Who it is for"}</h3><p>{"Any healthcare organisation with a medical AI requirement that doesn't fit a standard category — from a single department to a whole new service."}</p></div>
+<div className="detail-card reveal" style={{ "--d": ".08s" } as CSSProperties}><h3>{"Who it is for"}</h3><p>{"Any healthcare organization with a medical AI requirement that doesn't fit a standard category — from a single department to a whole new service."}</p></div>
 </div>
 <div style={{ height: "48px" } as CSSProperties}></div>
 <div className="sec-head reveal">

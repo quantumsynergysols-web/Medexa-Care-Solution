@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import Link from "next/link";
 import { ContactForm } from "@/components/LeadForms";
+import PageSchema from "@/components/StructuredData";
 import { pageMetadata } from "@/lib/site";
 
 export const metadata = pageMetadata("ai-research");
@@ -8,6 +9,7 @@ export const metadata = pageMetadata("ai-research");
 export default function AiResearchPage() {
   return (
     <>
+<PageSchema id="ai-research" />
 <div className="page active" data-page="ai-research">
 <section className="page-hero">
 <div className="grid-bg" aria-hidden="true"></div>
@@ -27,11 +29,11 @@ export default function AiResearchPage() {
 <div className="sec-head reveal">
 <p className="kicker">{"What this service is"}</p>
 <h2>{"Medical Research & Data — explained plainly"}</h2>
-<p>{"Hospitals and medical centres sit on years of valuable data — patient outcomes, operational records, studies and reports — that is too large and too messy to analyse by hand. Our Medical Research & Data service uses AI to organise, analyse and summarise that data: research support, cohort and outcome analysis, literature and evidence summaries, and clear reports your team can act on."}</p>
+<p>{"Hospitals and medical centers sit on years of valuable data — patient outcomes, operational records, studies and reports — that is too large and too messy to analyze by hand. Our Medical Research & Data service uses AI to organize, analyze and summarize that data: research support, cohort and outcome analysis, literature and evidence summaries, and clear reports your team can act on."}</p>
 </div>
 <div className="detail-grid">
-<div className="detail-card reveal"><h3>{"What it does for you"}</h3><p>{"Research and reporting that would take weeks of manual work are delivered in days, and leadership decisions are based on your own facility's real data — analysed properly, not guessed from samples."}</p></div>
-<div className="detail-card reveal" style={{ "--d": ".08s" } as CSSProperties}><h3>{"Who it is for"}</h3><p>{"Hospitals, medical centres, research-minded clinics and healthcare organisations that need research support, data analysis or regular insight reporting."}</p></div>
+<div className="detail-card reveal"><h3>{"What it does for you"}</h3><p>{"Research and reporting that would take weeks of manual work are delivered in days, and leadership decisions are based on your own facility's real data — analyzed properly, not guessed from samples."}</p></div>
+<div className="detail-card reveal" style={{ "--d": ".08s" } as CSSProperties}><h3>{"Who it is for"}</h3><p>{"Hospitals, medical centers, research-minded clinics and healthcare organizations that need research support, data analysis or regular insight reporting."}</p></div>
 </div>
 <div style={{ height: "48px" } as CSSProperties}></div>
 <div className="sec-head reveal">
@@ -39,7 +41,7 @@ export default function AiResearchPage() {
 <h2>{"How Medical Research & Data works, day to day"}</h2>
 <p>{"No black box — this is exactly what happens once the service is running."}</p>
 </div>
-<div className="plain-steps"><div className="plain-step reveal"><span className="how-num">{"How it works · 1"}</span><b>{"Data organised first"}</b><p>{"We structure your facility's data — records, outcomes, operational data — so it can actually be analysed, with access scoped and controlled."}</p></div><div className="plain-step reveal"><span className="how-num">{"How it works · 2"}</span><b>{"AI analysis, human review"}</b><p>{"AI performs the heavy analysis — patterns, comparisons, summaries — and every output is reviewed with your team before it is used."}</p></div><div className="plain-step reveal"><span className="how-num">{"How it works · 3"}</span><b>{"Reports people can use"}</b><p>{"Findings are delivered as clear reports and insights, written for clinicians and decision-makers — not raw data dumps."}</p></div></div>
+<div className="plain-steps"><div className="plain-step reveal"><span className="how-num">{"How it works · 1"}</span><b>{"Data organized first"}</b><p>{"We structure your facility's data — records, outcomes, operational data — so it can actually be analyzed, with access scoped and controlled."}</p></div><div className="plain-step reveal"><span className="how-num">{"How it works · 2"}</span><b>{"AI analysis, human review"}</b><p>{"AI performs the heavy analysis — patterns, comparisons, summaries — and every output is reviewed with your team before it is used."}</p></div><div className="plain-step reveal"><span className="how-num">{"How it works · 3"}</span><b>{"Reports people can use"}</b><p>{"Findings are delivered as clear reports and insights, written for clinicians and decision-makers — not raw data dumps."}</p></div></div>
 <div style={{ height: "48px" } as CSSProperties}></div>
 <div className="sec-head reveal">
 <p className="kicker">{"What's included"}</p>
@@ -67,7 +69,7 @@ export default function AiResearchPage() {
 <div className="reveal-l">
 <p className="kicker">{"Contact Us"}</p>
 <h2>{"Talk to us about Medical Research & Data"}</h2>
-<p className="cs-lede">{"Have a research question or data you can't analyse by hand? Contact us — the free AI consultation maps what your data can answer."}</p>
+<p className="cs-lede">{"Have a research question or data you can't analyze by hand? Contact us — the free AI consultation maps what your data can answer."}</p>
 <div className="contact-points">
 <div className="cp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span><b>{"Free first step"}</b>{" — a free billing audit or a free AI consultation, with written findings."}</span></div>
 <div className="cp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6 9 17l-5-5" /></svg><span><b>{"Exact quote in writing"}</b>{" — before any work begins, with no obligation to proceed."}</span></div>
