@@ -1,4 +1,4 @@
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
 import { fieldErrors, isEmail, leadSchema } from "@/lib/lead-schema";
 import { containsLikelyPhi, PHI_BLOCK_MESSAGE } from "@/lib/phi";
 import { estimateFee } from "@/lib/pricing";
@@ -75,7 +75,9 @@ export async function POST(request: Request) {
     );
   }
 
-  await notifyNewLead(lead);
+  // Emails and the webhook run after the visitor gets the answer, so "Sending…" is not held
+  // up by the mail server. The lead is already saved, so a mail failure loses nothing.
+  after(() => notifyNewLead(lead));
 
   return NextResponse.json(
     {

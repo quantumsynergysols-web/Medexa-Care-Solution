@@ -114,7 +114,7 @@ export const NAV: NavItem[] = [
             { href: "/pricing", label: "Pricing — Get a Quote" },
             { href: "/specialties", label: "Specialties" },
             { href: "/for-you", label: "Who We Serve" },
-            { href: "/solutions", label: "Solutions — Billing Platform" },
+            { href: "/solutions/billing-platform", label: "Billing Platform" },
             { href: "/solutions/clearinghouse", label: "Clearinghouse Platform" },
             { href: "/solutions/practice-software", label: "Practice Software" },
           ],

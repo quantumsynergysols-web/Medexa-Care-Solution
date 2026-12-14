@@ -62,7 +62,8 @@ function useLeadForm(formType: FormType, successText: (values: Values) => string
         setStatus("idle");
         return;
       }
-      setDoneText(successText(values));
+      const ref = typeof data.reference === "string" && data.reference !== "MX-RECEIVED" ? data.reference : "";
+      setDoneText(successText(values) + (ref ? ` Your reference: ${ref}.` : ""));
       setStatus("done");
       const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       requestAnimationFrame(() =>

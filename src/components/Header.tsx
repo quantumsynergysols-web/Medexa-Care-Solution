@@ -117,6 +117,8 @@ export default function Header() {
   const [mobileGroup, setMobileGroup] = useState<string | null>(null);
   const [scrolled, setScrolled] = useState(false);
   const headerRef = useRef<HTMLElement>(null);
+  const burgerRef = useRef<HTMLButtonElement>(null);
+  const mobileRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -124,6 +126,19 @@ export default function Header() {
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  // Phone menu: move focus into it when it opens, and close it with Escape (focus back on the burger).
+  useEffect(() => {
+    if (!mobileOpen) return;
+    mobileRef.current?.querySelector<HTMLElement>("a, button")?.focus();
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      setMobileOpen(false);
+      burgerRef.current?.focus();
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [mobileOpen]);
 
   // Close any open dropdown when clicking elsewhere on the page.
   useEffect(() => {
@@ -188,6 +203,7 @@ export default function Header() {
             Free AI Consultation
           </Link>
           <button
+            ref={burgerRef}
             className="burger"
             id="burger"
             type="button"
@@ -200,7 +216,7 @@ export default function Header() {
           </button>
         </div>
       </div>
-      <div className={`mobile-menu${mobileOpen ? " open" : ""}`} id="mobileMenu">
+      <div ref={mobileRef} className={`mobile-menu${mobileOpen ? " open" : ""}`} id="mobileMenu">
         <Link className="mobile-brand" href="/" aria-label="Medexa Care Solutions — home" onClick={closeAll}>
           {logo}
         </Link>
